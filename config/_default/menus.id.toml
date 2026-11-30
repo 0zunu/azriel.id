@@ -113,11 +113,11 @@
   pageRef = "tools/merge-pdf"
 # =====================Penutup======================
 
-[[main]]
-  identifier = "status"
-  pre = "status"
-  url = "https://status.azriel.id"
-  weight = 60
+# [[main]]
+#   identifier = "status"
+#   pre = "status"
+#   url = "https://status.azriel.id"
+#   weight = 60
 
 [[main]]
   identifier = "github"
@@ -154,5 +154,5 @@
 [[footer]]
   name = ""
   pre = "rss"
-  url = "index.xml"
+  url = "https://status.azriel.id"
   weight = 40
