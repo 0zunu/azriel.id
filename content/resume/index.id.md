@@ -14,7 +14,7 @@ showDateOnlyInArticle: false
 showDateUpdated: true
 showDate: true
 date: 2025-04-28
-lastmod: 2026-11-15
+lastmod: 2026-12-27
 showComments: false
 showHeadingAnchors: false
 showPagination: false
@@ -68,7 +68,7 @@ Mengembangkan dan memelihara aplikasi web, Mengelola database, Mengoptimalkan ki
 
 <!-- TVRI Nasional -->
 
-{{< timelineItem icon="tv" header="IT Broadcasting" badge="April 2025 - Juli 2025" subheader="TVRI Nasional" >}}
+{{< timelineItem icon="tv" header="IT Broadcasting" badge="April 2025 - Juli 2025" subheader="Magang di TVRI Nasional" >}}
 
 Membantu program acara untuk menampilkan materi, Monitoring selama pra-produksi dan pasca-produksi, Mengoperasikan VMix, dan Membantu Liputan.
 
@@ -81,7 +81,7 @@ Membantu program acara untuk menampilkan materi, Monitoring selama pra-produksi 
 
 <!-- Korps Brimob Polri -->
 
-{{< timelineItem icon="police" header="Staff Administrasi" badge="Februari 2020 - Maret 2020" subheader="Korps Brimob Polri" >}}
+{{< timelineItem icon="police" header="Staf Administrasi" badge="Februari 2020 - Maret 2020" subheader="Magang di Korps Brimob Polri" >}}
 
 Melakukan pemeliharaan perangkat keras, Membuat Penomoran surat, Membuat surat tugas operasi zebra, dan Mengirim surat tugas.
 

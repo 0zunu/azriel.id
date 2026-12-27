@@ -15,7 +15,7 @@ showDateOnlyInArticle: false
 showDateUpdated: true
 showDate: true
 date: 2025-04-28
-lastmod: 2026-11-15
+lastmod: 2026-12-27
 showComments: false
 showPagination: false
 showReadingTime: false
@@ -68,7 +68,7 @@ Developing and maintaining web applications, managing databases, optimizing appl
 
 <!-- TVRI Nasional -->
 
-{{< timelineItem icon="tv" header="IT Broadcasting" badge="April 2025 - July 2025" subheader="TVRI Nasional" >}}
+{{< timelineItem icon="tv" header="IT Broadcasting" badge="April 2025 - July 2025" subheader="Internship at TVRI Nasional" >}}
 
 Assisted in displaying materials for broadcast programs, monitoring during pre-production and post-production, operating VMix, and assisting with coverage.
 
@@ -81,7 +81,7 @@ Assisted in displaying materials for broadcast programs, monitoring during pre-p
 
 <!-- Korps Brimob Polri -->
 
-{{< timelineItem icon="police" header="Administration Staff" badge="February 2020 - March 2020" subheader="Korps Brimob Polri" >}}
+{{< timelineItem icon="police" header="Administrative Staff" badge="February 2020 - March 2020" subheader="Internship at Korps Brimob Polri" >}}
 
 Performed hardware maintenance, created letter numbering, drafted zebra operation task letters, and Sending assignment letters.
 
