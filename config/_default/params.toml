@@ -20,10 +20,12 @@ replyByEmail = false
 mainSections = ["articles", "study", "portfolio"]
 # robots = ""
 
-disableImageOptimization = true
+disableImageOptimization = false
 # disableImageOptimizationMD = false
 disableTextInHeader = true
 # backgroundImageWidth = 1200
+
+enableWebP = true
 
 defaultBackgroundImage = "/images/background.webp" # used as default for background images
 backgroundCanvas = true
@@ -65,10 +67,11 @@ fingerprintAlgorithm = "sha512" # Valid values are "sha512" (default), "sha384",
   showScrollToTop = true
 
 [homepage]
-  layout = "background" # valid options: page, profile, hero, card, background, custom
-  homepageImage = "images/background.webp" # used in: hero, and card
+  layout = "background" # valid options: page, profile, hero, card, background, editorial, custom
+  # homepageImage = "images/background.webp" # used in: hero, and card
   showRecent = true
-  showRecentItems = 6
+  showRecentItems = 4
+  magazineView = true # a large lead article followed by cards
   showMoreLink = true
   showMoreLinkDest = "/articles"
   cardView = true
@@ -187,11 +190,11 @@ fingerprintAlgorithm = "sha512" # Valid values are "sha512" (default), "sha384",
   globalWidgetPosition = "right"
 
 [kofi]
-  identifier = "ozunu"
-  globalWidget = true
-  globalWidgetText = ""
-  globalWidgetBackgroundColor = "#00B9FE"
-  globalWidgetTextColor = "#FFFFFF"
+  # identifier = "ozunu"
+  # globalWidget = true
+  # globalWidgetText = ""
+  # globalWidgetBackgroundColor = "#00B9FE"
+  # globalWidgetTextColor = "#FFFFFF"
 
 [verification]
   # google = ""
