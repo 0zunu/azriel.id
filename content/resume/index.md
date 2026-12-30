@@ -15,7 +15,7 @@ showDateOnlyInArticle: false
 showDateUpdated: true
 showDate: true
 date: 2025-04-28
-lastmod: 2026-12-27
+lastmod: 2026-12-30
 showComments: false
 showPagination: false
 showReadingTime: false
@@ -70,7 +70,7 @@ Developing and maintaining web applications, managing databases, optimizing appl
 
 {{< timelineItem icon="tv" header="IT Broadcasting" badge="April 2025 - July 2025" subheader="Internship at TVRI Nasional" >}}
 
-Assisted in displaying materials for broadcast programs, monitoring during pre-production and post-production, operating VMix, and assisting with coverage.
+Assisted in displaying materials for broadcast programs, monitoring during pre-production and post-production, operating vMix, and assisting with coverage.
 
 {{< gallery >}}
 <img class="customEntitityLogo"  src="/resume/tvri-nasional.png" />

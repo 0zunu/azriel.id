@@ -14,7 +14,7 @@ showDateOnlyInArticle: false
 showDateUpdated: true
 showDate: true
 date: 2025-04-28
-lastmod: 2026-12-27
+lastmod: 2026-12-30
 showComments: false
 showHeadingAnchors: false
 showPagination: false
@@ -70,7 +70,7 @@ Mengembangkan dan memelihara aplikasi web, Mengelola database, Mengoptimalkan ki
 
 {{< timelineItem icon="tv" header="IT Broadcasting" badge="April 2025 - Juli 2025" subheader="Magang di TVRI Nasional" >}}
 
-Membantu program acara untuk menampilkan materi, Monitoring selama pra-produksi dan pasca-produksi, Mengoperasikan VMix, dan Membantu Liputan.
+Membantu program acara untuk menampilkan materi, Monitoring selama pra-produksi dan pasca-produksi, Mengoperasikan vMix, dan Membantu Liputan.
 
 {{< gallery >}}
 <img class="customEntitityLogo"  src="/resume/tvri-nasional.png" />
