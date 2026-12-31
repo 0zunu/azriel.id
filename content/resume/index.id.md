@@ -14,7 +14,7 @@ showDateOnlyInArticle: false
 showDateUpdated: true
 showDate: true
 date: 2025-04-28
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 showComments: false
 showHeadingAnchors: false
 showPagination: false
@@ -194,7 +194,7 @@ Lulus dengan keahlian Cisco Packet Tracer dan MikroTik.
 
 ## Sertifikat
 
-{{< accordion mode="collapse" >}}
+{{< accordion mode="open" separated=true >}}
 
 {{< accordionItem title="Sertifikat Penyelesaian Programiz" icon="award" open=true >}}
 

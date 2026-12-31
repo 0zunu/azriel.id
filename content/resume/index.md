@@ -15,7 +15,7 @@ showDateOnlyInArticle: false
 showDateUpdated: true
 showDate: true
 date: 2025-04-28
-lastmod: 2026-12-30
+lastmod: 2026-12-31
 showComments: false
 showPagination: false
 showReadingTime: false
@@ -194,7 +194,7 @@ Graduated with skills in Cisco Packet Tracer and MikroTik.
 
 ## Certificates
 
-{{< accordion mode="collapse" >}}
+{{< accordion mode="open" separated=true >}}
 
 {{< accordionItem title="Certificate of Completion on Programiz" icon="award" open=true >}}
 
