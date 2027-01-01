@@ -15,7 +15,7 @@ showDateOnlyInArticle: false
 showDateUpdated: true
 showDate: true
 date: 2025-04-28
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 showComments: false
 showPagination: false
 showReadingTime: false
